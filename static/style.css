@@ -1,0 +1,131 @@
+/* Reset base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #fff8f0;
+    color: #222;
+    line-height: 1.6;
+}
+
+/* Navbar */
+header {
+    background: linear-gradient(90deg, #b22222, #ff6347);
+    color: white;
+    padding: 1rem 0;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+.navbar .logo {
+    font-size: 1.6rem;
+    font-weight: 700;
+}
+
+.navbar .logo span {
+    color: #ffe;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 1rem;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: opacity 0.2s;
+}
+
+.navbar a:hover {
+    opacity: 0.8;
+}
+
+/* Main */
+main {
+    max-width: 1000px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+/* Footer */
+footer {
+    background-color: #333;
+    color: #eee;
+    text-align: center;
+    padding: 1.5rem;
+    margin-top: 3rem;
+    font-size: 0.9rem;
+}
+
+/* Hero section */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    padding: 2rem;
+}
+
+.hero img {
+    width: 45%;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.hero-content {
+    width: 50%;
+}
+
+.hero h1 {
+    color: #b22222;
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.hero p {
+    margin-bottom: 1.5rem;
+}
+
+.btn {
+    display: inline-block;
+    padding: 0.8rem 1.4rem;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background 0.2s;
+}
+
+.btn-primary {
+    background-color: #b22222;
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: #911b1b;
+}
+
+.btn-secondary {
+    background-color: #ff6347;
+    color: white;
+}
+
+.btn-secondary:hover {
+    background-color: #e2533a;
+}

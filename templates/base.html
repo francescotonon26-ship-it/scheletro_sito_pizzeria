@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Pizzeria & Karaoke{% endblock %}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">Pizzeria <span>& Karaoke</span></div>
+            <ul>
+                <li><a href="{{ url_for('home') }}">Home</a></li>
+                <li><a href="#">Menu</a></li>
+                <li><a href="#">Karaoke</a></li>
+                <li><a href="#">Prenota</a></li>
+                <li><a href="#">Contatti</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+
+    <footer>
+        <p>📍 Via Roma 12, Torino — Tel. 011 1234567</p>
+        <p>&copy; 2025 Pizzeria & Karaoke. Tutti i diritti riservati.</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+
+{% block title %}Home | Pizzeria & Karaoke{% endblock %}
+
+{% block content %}
+<section class="hero">
+    <div class="hero-content">
+        <h1>Benvenuti alla Pizzeria & Karaoke</h1>
+        <p>Pizza artigianale, atmosfera accogliente e serate karaoke ogni weekend. Vieni a gustare la nostra cucina e divertiti con amici e musica dal vivo!</p>
+        <a href="#" class="btn btn-primary">Prenota ora</a>
+        <a href="#" class="btn btn-secondary">Scopri il Karaoke</a>
+    </div>
+    <img src="{{ url_for('static', filename='images/locale.jpg') }}" alt="Locale Pizzeria Karaoke">
+</section>
+{% endblock %}
